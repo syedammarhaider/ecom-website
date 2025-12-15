@@ -1,0 +1,29 @@
+# QUICK FIX OPTIONS:
+
+## Option 1: Use Gmail SMTP (Recommended)
+# Replace your current mail settings in .env with:
+MAIL_MAILER=smtp
+MAIL_HOST=smtp.gmail.com
+MAIL_PORT=587
+MAIL_USERNAME=your-gmail@gmail.com
+MAIL_PASSWORD=your-app-password
+MAIL_FROM_ADDRESS=your-gmail@gmail.com
+MAIL_FROM_NAME="Your App Name"
+
+## Option 2: Use Log Driver (For testing only)
+# This will log emails instead of sending them:
+MAIL_MAILER=log
+
+## Option 3: Use Mailhog (Local testing)
+# Install Mailhog first: docker run -d -p 1025:1025 -p 8025:8025 mailhog/mailhog
+# Then use:
+MAIL_MAILER=smtp
+MAIL_HOST=127.0.0.1
+MAIL_PORT=1025
+MAIL_USERNAME=null
+MAIL_PASSWORD=null
+MAIL_FROM_ADDRESS=test@localhost
+MAIL_FROM_NAME="Your App Name"
+
+# After updating .env, run:
+php artisan config:clear

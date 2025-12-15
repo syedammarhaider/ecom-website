@@ -1,0 +1,10 @@
+# For development/testing, use Mailtrap (free service):
+# Sign up at https://mailtrap.io and get your credentials
+
+MAIL_MAILER=smtp
+MAIL_HOST=smtp.mailtrap.io
+MAIL_PORT=2525
+MAIL_USERNAME=your-mailtrap-username
+MAIL_PASSWORD=your-mailtrap-password
+MAIL_FROM_ADDRESS=test@yourapp.com
+MAIL_FROM_NAME="Your App Name"

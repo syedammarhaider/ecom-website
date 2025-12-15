@@ -1,0 +1,12 @@
+# For quick local testing, you can use PHP's mail() function:
+# Note: This requires a local mail server to be configured
+
+MAIL_MAILER=sendmail
+MAIL_SENDMAIL_PATH=/usr/sbin/sendmail -bs -i
+MAIL_FROM_ADDRESS=test@localhost
+MAIL_FROM_NAME="Your App Name"
+
+# On Windows, you might need to configure PHP.ini:
+# SMTP = smtp.gmail.com
+# smtp_port = 587
+# sendmail_from = your-email@gmail.com

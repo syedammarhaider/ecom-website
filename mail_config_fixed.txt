@@ -1,0 +1,19 @@
+# FIXED MAIL CONFIGURATION - Add these to your .env file:
+
+# Option 1: Use Mailtrap for development (recommended)
+# Sign up at https://mailtrap.io and get your credentials
+MAIL_MAILER=smtp
+MAIL_HOST=smtp.mailtrap.io
+MAIL_PORT=2525
+MAIL_USERNAME=your-mailtrap-username
+MAIL_PASSWORD=your-mailtrap-password
+MAIL_FROM_ADDRESS=noreply@yourapp.com
+MAIL_FROM_NAME="${APP_NAME}"
+
+# Option 2: Use log driver for testing
+# MAIL_MAILER=log
+# MAIL_LOG_CHANNEL=stack
+
+# IMPORTANT: After updating .env, run:
+# php artisan config:cache
+# php artisan config:clear
